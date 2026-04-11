@@ -1,5 +1,5 @@
 import pygame
-from constants import SCREEN_WIDTH, SCREEN_HEIGHT
+from constants import SCREEN_WIDTH, SCREEN_HEIGHT, FPS
 from logger import log_state
 
 def main():
@@ -18,7 +18,7 @@ def main():
                 return
         screen.fill("black")
         pygame.display.flip()
-        dt = clk.tick(60) / 1000
+        dt = clk.tick(FPS) / 1000
         
 
 

@@ -44,8 +44,8 @@ def main():
                 sys.exit()
             for shot in shots:
                 if(asteroid.collides_with(shot)):
-                   log_event("asteroid_stot")
-                   asteroid.kill()
+                   log_event("asteroid_shot")
+                   asteroid.split()
                    shot.kill()
         pygame.display.flip()
         dt = clk.tick(FPS) / 1000
